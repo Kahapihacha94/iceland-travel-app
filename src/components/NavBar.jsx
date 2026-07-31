@@ -4,6 +4,8 @@ const tabs = [
   { to: '/', label: '今日', icon: '🌤️' },
   { to: '/days', label: '行程', icon: '📅' },
   { to: '/hotels', label: '住宿', icon: '🏨' },
+  { to: '/tips', label: '小持', icon: '💡' },
+  { to: '/resources', label: '連結', icon: '🔗' },
 ]
 
 export default function NavBar() {
@@ -13,11 +15,11 @@ export default function NavBar() {
       {tabs.map(t => (
         <NavLink key={t.to} to={t.to} end={t.to === '/'}
           className={({ isActive }) =>
-            "flex-1 flex flex-col items-center py-2 text-xs transition-colors " +
+            "flex-1 flex flex-col items-center py-2 transition-colors " +
             (isActive ? "text-cyan-400" : "text-slate-400 hover:text-slate-200")
           }>
-          <span className="text-xl">{t.icon}</span>
-          <span>{t.label}</span>
+          <span className="text-lg">{t.icon}</span>
+          <span className="text-[10px] mt-0.5">{t.label}</span>
         </NavLink>
       ))}
     </nav>
