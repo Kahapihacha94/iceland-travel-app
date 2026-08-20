@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>冰島旅遊手冊 2026 🧊</title>
+<style>
+  :root {
+    --bg: #0f172a; --surface: #1e293b; --surface2: #273549;
+    --border: #334155; --text: #f1f5f9; --muted: #94a3b8;
+    --cyan: #06b6d4; --amber: #f59e0b; --red: #ef4444;
+    --green: #22c55e; --indigo: #818cf8; --orange: #f97316;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 15px; line-height: 1.6; }
+  .toc { background: var(--surface); border-bottom: 1px solid var(--border); padding: 16px 20px; position: sticky; top: 0; z-index: 100; overflow-x: auto; white-space: nowrap; }
+  .toc a { color: var(--cyan); text-decoration: none; margin-right: 16px; font-size: 13px; }
+  .toc a:hover { text-decoration: underline; }
+  .hero { background: linear-gradient(135deg, #0c4a6e 0%, #0f172a 100%); padding: 40px 20px 32px; text-align: center; border-bottom: 1px solid var(--border); }
+  .hero h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+  .hero p { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .sos-bar { background: #7f1d1d; border: 1px solid #dc2626; margin: 16px; border-radius: 12px; padding: 14px 18px; }
+  .sos-bar h2 { color: #fca5a5; font-size: 15px; margin-bottom: 8px; }
+  .sos-bar .number { font-size: 26px; font-weight: 900; color: #fff; letter-spacing: 1px; }
+  .sos-bar .sub { color: #fca5a5; font-size: 13px; margin-top: 4px; }
+  .section { margin: 0 12px 20px; }
+  .section-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); padding: 4px 0 10px; border-bottom: 1px solid var(--border); margin-bottom: 12px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+  .card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+  .card pre { white-space: pre-wrap; font-family: inherit; font-size: 13.5px; color: #cbd5e1; line-height: 1.7; }
+  .warn { background: #451a03; border-color: #b45309; }
+  .warn h3 { color: var(--amber); }
+  .danger { background: #450a0a; border-color: #b91c1c; }
+  .danger h3 { color: #fca5a5; }
+  .booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .booking-item { background: var(--surface2); border-radius: 8px; padding: 10px 12px; }
+  .booking-item .label { font-size: 11px; color: var(--muted); margin-bottom: 3px; }
+  .booking-item .value { font-size: 14px; font-weight: 600; }
+  .lights-grid { display: flex; flex-direction: column; gap: 6px; }
+  .light-row { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px; border-radius: 8px; }
+  .light-row.low { background: #1c1a09; border-left: 3px solid #ca8a04; }
+  .light-row.mid { background: #0c1a2e; border-left: 3px solid #3b82f6; }
+  .light-row.high { background: #1a0808; border-left: 3px solid #dc2626; }
+  .light-row .icon { font-size: 20px; flex-shrink: 0; width: 28px; text-align: center; }
+  .light-row .info .name { font-size: 13px; font-weight: 700; }
+  .light-row .info .desc { font-size: 12px; color: var(--muted); }
+  .road-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .road-table th { background: var(--surface2); padding: 8px 10px; text-align: left; color: var(--muted); font-weight: 600; }
+  .road-table td { padding: 8px 10px; border-top: 1px solid var(--border); }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 99px; margin-left: 4px; }
+  .badge-red { background: #7f1d1d; color: #fca5a5; }
+  .badge-green { background: #14532d; color: #86efac; }
+  .badge-amber { background: #451a03; color: #fcd34d; }
+  .tel { color: var(--cyan); font-weight: 700; font-size: 16px; text-decoration: none; }
+  a { color: var(--cyan); }
+  @media (max-width: 400px) { .booking-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- TOC -->
+<nav class="toc">
+  🧭
+  <a href="#booking">訂單</a>
+  <a href="#pickup">取車</a>
+  <a href="#emergency">緊急</a>
+  <a href="#accident">事故</a>
+  <a href="#flat">爆胎</a>
+  <a href="#stuck">陷車</a>
+  <a href="#fuel">加油</a>
+  <a href="#extras">配備</a>
+  <a href="#lights">警示燈</a>
+  <a href="#road">道路規範</a>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>🧊 冰島旅遊手冊 2026</h1>
+  <p>8/20 出發 — 9/4 返台 ✈️ 離線可用</p>
+</div>
+
+<!-- SOS -->
+<div class="sos-bar">
+  <h2>🚨 緊急號碼</h2>
+  <div><a class="number" href="tel:+3547874444">+354-787-4444</a> <span style="color:#fca5a5;font-size:13px">Lotus 租車（按 3）</span></div>
+  <div style="margin-top:6px"><a class="number" href="tel:112" style="font-size:22px">112</a> <span style="color:#fca5a5;font-size:13px">冰島緊急救援</span></div>
+  <div class="sub">📧 lotus@lotuscarrental.is　　⚠️ 禁止自行叫拖吊或修車廠！</div>
+</div>
+
+<!-- 訂單 -->
+<section class="section" id="booking">
+  <div class="section-title">🚗 租車訂單</div>
+  <div class="card">
+    <h3>訂單編號：154755　<span class="badge badge-green">Platinum 保險</span></h3>
+    <div class="booking-grid" style="margin-top:12px">
+      <div class="booking-item"><div class="label">取車</div><div class="value">8/21（五）17:00</div></div>
+      <div class="booking-item"><div class="label">還車</div><div class="value">9/3（四）20:00</div></div>
+      <div class="booking-item"><div class="label">車型</div><div class="value">Toyota RAV4 4x4</div></div>
+      <div class="booking-item"><div class="label">保險自付額</div><div class="value" style="color:#86efac">0 ISK ✅</div></div>
+      <div class="booking-item" style="grid-column:1/-1"><div class="label">地點</div><div class="value" style="font-size:13px">Flugvellir 6, 230 Keflavík</div></div>
+    </div>
+    <div style="margin-top:12px;font-size:13px;color:var(--muted)">
+      ✅ 4WD &nbsp;✅ F-road 允許 &nbsp;✅ 加熱座椅 &nbsp;✅ 免費GPS &nbsp;✅ Wi-Fi（Platinum 免費）<br>
+      ✅ USB/AUX &nbsp;✅ 無線充電 &nbsp;✅ 倒車攝影機 &nbsp;✅ 冬季輪胎<br><br>
+      <strong>注意：</strong>攜帶駕照 · 禁止吸菸 · 保持清潔 · 還車加滿油
+    </div>
+  </div>
+</section>
+
+<!-- 取車 -->
+<section class="section" id="pickup">
+  <div class="section-title">🛬 KEF 機場取車流程</div>
+  <div class="card">
+    <h3>步驟流程</h3>
+    <pre>1. 取行李 → 清關 → 走出入境大廳
+2. 找機場外 Shuttle Stop（接駁站）
+3. 搭免費接駁車（約7分鐘）到辦公室
+
+⏰ 05:00–18:00 到站：直接搭車，不需預約
+⏰ 18:00 以後到站：先清關再打電話
+   📞 +354-787-4444（按 1）
+   或 shuttle.lotuscarrental.is 預約
+
+4. 備妥文件：駕照 + 護照 + 付款信用卡
+5. 現場簽署租車合約
+6. 取鑰匙前：拍照記錄車身現況（四面＋里程）</pre>
+  </div>
+</section>
+
+<!-- 緊急救援 -->
+<section class="section" id="emergency">
+  <div class="section-title">🚨 緊急道路救援</div>
+  <div class="card danger">
+    <h3>⚠️ 鐵則：任何狀況先打給 Lotus</h3>
+    <pre>自行叫拖吊或修車廠 → 保險直接失效！
+
+📞 +354-787-4444 → 按 Option 3
+📧 lotus@lotuscarrental.is
+   主旨：Breakdown Assistance – 154755
+   附上：問題描述 + 現場照片 + GPS位置</pre>
+  </div>
+</section>
+
+<!-- 事故 -->
+<section class="section" id="accident">
+  <div class="section-title">💥 事故處理</div>
+  <div class="card">
+    <h3>發生事故 — 步驟</h3>
+    <pre>1. 📸 拍照：多角度記錄所有損傷
+2. 🔶 移至安全位置，開警示燈
+3. 📞 聯絡 Lotus：+354-787-4444 → Option 3
+
+若有對方（第三方）：
+  • 全名、電話/Email
+  • 駕照號碼（直接拍照）
+  • Kennitala（本地人身分證號）
+
+若是其他租車公司：
+  • 公司名、車牌、訂單號、駕駛資料
+
+⚠️ Platinum 保險仍需通知，對方才能求償</pre>
+  </div>
+  <div class="card">
+    <h3>車輛損壞後的選擇</h3>
+    <pre>🟢 車可以開：
+  • 外觀小傷（不影響行駛）→ 繼續旅程
+  • 影響行駛（缺鏡/保險桿）→ 傳位置給Lotus
+    他們會找最近修車廠（可能需要1整天）
+
+🔴 車不能開：
+  • 提供位置 + 住宿地址
+  • 等替換車輛（數小時至1天）
+  • Platinum：拖吊自付額 35,000 ISK
+  • 無Platinum：全額自付
+
+💸 拖吊費：45,000–200,000+ ISK（$310–$1,400）</pre>
+  </div>
+</section>
+
+<!-- 爆胎 -->
+<section class="section" id="flat">
+  <div class="section-title">🛞 爆胎處理</div>
+  <div class="card">
+    <h3>方法一：換備胎</h3>
+    <pre>1. 平地停車，拉手煞車
+2. 備胎在後行李箱或車底（7人座在車底）
+3. 先稍鬆螺帽，再用千斤頂頂起車
+4. 換上備胎，手鎖螺帽
+5. 放下車，扳手鎖緊
+6. 謹慎行駛，致電Lotus確認</pre>
+  </div>
+  <div class="card">
+    <h3>方法二：Conti MobilityKit 補胎液</h3>
+    <pre>1. 確認是否完全沒氣（還是慢漏）
+2. 慢漏氣 → 先打電話，Lotus引導去加油站充氣
+3. 找到車內 ContiMobilityKit
+4. 注入補胎液，用隨附壓縮機充氣
+5. 謹慎開到最近修車站，通知Lotus
+
+完成後致電：+354 787 4444 → Option 3</pre>
+  </div>
+</section>
+
+<!-- 陷車 -->
+<section class="section" id="stuck">
+  <div class="section-title">🪨 陷入積雪/泥地</div>
+  <div class="card warn">
+    <h3>陷車處理步驟</h3>
+    <pre>1. 📞 +354 787 4444 → Option 3（立即打）
+2. 📍 傳送 drop pin GPS 位置
+3. 📸 拍4張：前、後、左側、右側
+4. 等待 Lotus 派遣，不可接受其他人協助
+
+⚠️ 在封閉道路/F-road限制區/無冬季維護路段
+   保險完全無效，全額自付！
+
+費用：700–800 ISK/km，週末更貴
+總費用可達 45,000–200,000+ ISK</pre>
+  </div>
+</section>
+
+<!-- 加油 -->
+<section class="section" id="fuel">
+  <div class="section-title">⛽ 加油</div>
+  <div class="card">
+    <h3>N1 折扣 + 付款方式</h3>
+    <pre>🏷️ N1 折扣：
+  鑰匙圈上的 N1 小標籤 → 靠近感應器
+  自動省 5 ISK/公升
+
+💳 冰島自助加油站需要 PIN 碼
+  替代：Apple Pay / Google Pay / 感應 / 簽帳卡
+
+⚠️ Pro Tip：
+  輸入「指定 ISK 金額」（例如 5000 ISK）
+  ❌ 絕對不選「Pay Full（滿額）」
+  → 會凍結大額預授權，扣款後才解凍</pre>
+  </div>
+</section>
+
+<!-- 配備 -->
+<section class="section" id="extras">
+  <div class="section-title">📦 附加配備 &amp; 費用</div>
+  <div class="card">
+    <h3>Wi-Fi 設備</h3>
+    <pre>✅ Platinum 保險 → 免費無限流量 Wi-Fi
+   支援多台設備同時連線
+
+連線方式：
+  按中間/側邊按鈕開機
+  掃描背面 QR 碼 或 輸入手寫金鑰
+
+⚠️ 遺失/損壞 → 賠償 15,000 ISK</pre>
+  </div>
+  <div class="card">
+    <h3>瓦德拉黑達貢隧道（必看！）</h3>
+    <pre>位置：阿克雷里 ↔ 胡薩維克（8/28–8/30 會通過）
+費用：2,500 ISK/次
+
+⚠️ 未付款直接通過：
+   隧道費 + 4,500 ISK 手續費
+
+建議在「管理我的預訂」預先加入</pre>
+  </div>
+  <div class="card">
+    <h3>其他費用參考</h3>
+    <pre>GPS 導航：1,490 ISK/天（隨車已免費附贈）
+  遺失/損壞 → 45,000 ISK
+
+冰島公路實體地圖：4,580 ISK</pre>
+  </div>
+</section>
+
+<!-- 警示燈 -->
+<section class="section" id="lights">
+  <div class="section-title">⚠️ 儀表板警示燈</div>
+  <div class="card" style="padding:12px">
+    <div style="display:flex;gap:10px;margin-bottom:12px;font-size:12px">
+      <span style="background:#ca8a04;color:#fff;padding:2px 8px;border-radius:4px">黃色 = 注意</span>
+      <span style="background:#3b82f6;color:#fff;padding:2px 8px;border-radius:4px">藍色 = 處理</span>
+      <span style="background:#dc2626;color:#fff;padding:2px 8px;border-radius:4px">紅色 = 立即停車</span>
+    </div>
+    <div class="lights-grid">
+      <div class="light-row low"><div class="icon">🌡️</div><div class="info"><div class="name">引擎藍燈</div><div class="desc">引擎冷卻中，正常，預熱後消失</div></div></div>
+      <div class="light-row low"><div class="icon">🔧</div><div class="info"><div class="name">檢查引擎燈</div><div class="desc">聯絡 Lotus 取得建議，可繼續行駛</div></div></div>
+      <div class="light-row low"><div class="icon">💡</div><div class="info"><div class="name">燈泡故障</div><div class="desc">到加油站換燈泡，或聯絡 Lotus</div></div></div>
+      <div class="light-row low"><div class="icon">🌊</div><div class="info"><div class="name">雨刷液低</div><div class="desc">到加油站補充，惡劣天氣影響能見度</div></div></div>
+      <div class="light-row low"><div class="icon">⛽</div><div class="info"><div class="name">燃油低</div><div class="desc">盡快加油！北部山區加油站稀少</div></div></div>
+      <div class="light-row low"><div class="icon">⚙️</div><div class="info"><div class="name">TCS 牽引力</div><div class="desc">謹慎駕駛，尤其是濕滑路面</div></div></div>
+      <div class="light-row low"><div class="icon">🔄</div><div class="info"><div class="name">DPF 再生（柴油）</div><div class="desc">以60km/h 行駛15-30分鐘，勿熄火</div></div></div>
+      <div class="light-row mid"><div class="icon">🚪</div><div class="info"><div class="name">車門/後箱/安全帶</div><div class="desc">確認所有門關好、安全帶扣好</div></div></div>
+      <div class="light-row mid"><div class="icon">🔵</div><div class="info"><div class="name">TPMS 輪胎氣壓</div><div class="desc">到加油站充氣（建議氣壓在駕駛側車門貼紙）</div></div></div>
+      <div class="light-row mid"><div class="icon">🅿️</div><div class="info"><div class="name">手煞車燈</div><div class="desc">完全放開手煞車；若仍亮→ 檢查煞車油</div></div></div>
+      <div class="light-row high"><div class="icon">🛑</div><div class="info"><div class="name">ABS 警告</div><div class="desc">緊急煞車受影響，謹慎行駛，聯絡 Lotus</div></div></div>
+      <div class="light-row high"><div class="icon">🛑</div><div class="info"><div class="name">BRAKE 煞車系統</div><div class="desc">立即停車！檢查煞車油，若仍亮勿繼續行駛</div></div></div>
+      <div class="light-row high"><div class="icon">🛢️</div><div class="info"><div class="name">機油壓力</div><div class="desc">立即熄火停車！加機油，聯絡 Lotus</div></div></div>
+      <div class="light-row high"><div class="icon">🔋</div><div class="info"><div class="name">電池充電</div><div class="desc">關閉電子設備，前往服務中心，有突然斷電風險</div></div></div>
+      <div class="light-row high"><div class="icon">🐢</div><div class="info"><div class="name">龜殼/跛行模式</div><div class="desc">限速20-50km/h，慢駛至安全地點，聯絡 Lotus</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 道路規範 -->
+<section class="section" id="road">
+  <div class="section-title">🛣️ 冰島道路規範</div>
+  <div class="card">
+    <h3>速限規定</h3>
+    <table class="road-table">
+      <tr><th>路況</th><th>速限</th></tr>
+      <tr><td>🏙️ 市區</td><td><strong>50 km/h</strong></td></tr>
+      <tr><td>🛣️ 柏油公路</td><td><strong>90 km/h</strong></td></tr>
+      <tr><td>🪨 碎石/砂石路</td><td><strong>80 km/h</strong></td></tr>
+      <tr><td>🏔️ F-Road 山區</td><td><strong>≤ 30 km/h</strong></td></tr>
+    </table>
+  </div>
+  <div class="card warn">
+    <h3>基本規則</h3>
+    <pre>🔆 大燈全時強制開啟（白天黑夜）
+🛡️ 所有座位強制繫安全帶
+📵 行駛中禁止手持手機
+🍺 酒駕上限：血液酒精 0.05%
+🚙 右側通行（同台灣）
+⚠️ 非道路駕駛（off-road）違法，重罰</pre>
+  </div>
+  <div class="card">
+    <h3>🌉 獨橋（Einbreiðar Brúar）</h3>
+    <pre>全冰島有 100+ 座單線獨橋
+規則：先到者先過，但需禮讓對向
+→ 對向有車時，靠右停車等待
+→ 不可搶行！事故全責自付</pre>
+  </div>
+  <div class="card warn">
+    <h3>🏔️ F-Road 注意事項（8/23 高地）</h3>
+    <pre>✅ RAV4 4WD 可進入 F-road
+路線：1號環島公路 → F26 → D208 → F224
+
+⚠️ 出發前確認 road.is 道路狀態
+⚠️ 涉水前下車徒步探測水深
+⚠️ 最佳涉水時間：清晨6-8點（融雪前）
+⚠️ 在封閉/未授權道路上：保險完全無效</pre>
+  </div>
+
+  <div class="card">
+    <h3>📞 實用號碼 &amp; 連結</h3>
+    <table class="road-table">
+      <tr><th>用途</th><th>號碼/網址</th></tr>
+      <tr><td>🚨 緊急救援</td><td><a href="tel:112">112</a></td></tr>
+      <tr><td>🚗 Lotus 租車</td><td><a href="tel:+3547874444">+354-787-4444</a></td></tr>
+      <tr><td>🛣️ 道路狀況</td><td><a href="https://www.road.is">road.is</a></td></tr>
+      <tr><td>🌤️ 天氣預報</td><td><a href="https://en.vedur.is">vedur.is</a></td></tr>
+      <tr><td>🧭 行程登記</td><td><a href="https://safetravel.is">safetravel.is</a></td></tr>
+      <tr><td>🅿️ 停車預訂</td><td><a href="https://parka.is">parka.is</a></td></tr>
+    </table>
+  </div>
+</section>
+
+<div style="text-align:center;padding:24px;color:var(--muted);font-size:12px">
+  🧊 冰島旅遊手冊 2026 · 離線版<br>
+  訂單 154755 · Lotus Car Rental · Platinum Insurance
+</div>
+
+</body>
+</html>
