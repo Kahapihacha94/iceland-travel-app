@@ -2,68 +2,117 @@
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>冰島旅遊手冊 2026 🧊</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>冰島旅遊完全手冊 2026</title>
 <style>
-  :root {
-    --bg: #0f172a; --surface: #1e293b; --surface2: #273549;
-    --border: #334155; --text: #f1f5f9; --muted: #94a3b8;
-    --cyan: #06b6d4; --amber: #f59e0b; --red: #ef4444;
-    --green: #22c55e; --indigo: #818cf8; --orange: #f97316;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--text); font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 15px; line-height: 1.6; }
-  .toc { background: var(--surface); border-bottom: 1px solid var(--border); padding: 16px 20px; position: sticky; top: 0; z-index: 100; overflow-x: auto; white-space: nowrap; }
-  .toc a { color: var(--cyan); text-decoration: none; margin-right: 16px; font-size: 13px; }
-  .toc a:hover { text-decoration: underline; }
-  .hero { background: linear-gradient(135deg, #0c4a6e 0%, #0f172a 100%); padding: 40px 20px 32px; text-align: center; border-bottom: 1px solid var(--border); }
-  .hero h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
-  .hero p { color: var(--muted); font-size: 14px; margin-top: 6px; }
-  .sos-bar { background: #7f1d1d; border: 1px solid #dc2626; margin: 16px; border-radius: 12px; padding: 14px 18px; }
-  .sos-bar h2 { color: #fca5a5; font-size: 15px; margin-bottom: 8px; }
-  .sos-bar .number { font-size: 26px; font-weight: 900; color: #fff; letter-spacing: 1px; }
-  .sos-bar .sub { color: #fca5a5; font-size: 13px; margin-top: 4px; }
-  .section { margin: 0 12px 20px; }
-  .section-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); padding: 4px 0 10px; border-bottom: 1px solid var(--border); margin-bottom: 12px; }
-  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
-  .card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
-  .card pre { white-space: pre-wrap; font-family: inherit; font-size: 13.5px; color: #cbd5e1; line-height: 1.7; }
-  .warn { background: #451a03; border-color: #b45309; }
-  .warn h3 { color: var(--amber); }
-  .danger { background: #450a0a; border-color: #b91c1c; }
-  .danger h3 { color: #fca5a5; }
-  .booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .booking-item { background: var(--surface2); border-radius: 8px; padding: 10px 12px; }
-  .booking-item .label { font-size: 11px; color: var(--muted); margin-bottom: 3px; }
-  .booking-item .value { font-size: 14px; font-weight: 600; }
-  .lights-grid { display: flex; flex-direction: column; gap: 6px; }
-  .light-row { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px; border-radius: 8px; }
-  .light-row.low { background: #1c1a09; border-left: 3px solid #ca8a04; }
-  .light-row.mid { background: #0c1a2e; border-left: 3px solid #3b82f6; }
-  .light-row.high { background: #1a0808; border-left: 3px solid #dc2626; }
-  .light-row .icon { font-size: 20px; flex-shrink: 0; width: 28px; text-align: center; }
-  .light-row .info .name { font-size: 13px; font-weight: 700; }
-  .light-row .info .desc { font-size: 12px; color: var(--muted); }
-  .road-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  .road-table th { background: var(--surface2); padding: 8px 10px; text-align: left; color: var(--muted); font-weight: 600; }
-  .road-table td { padding: 8px 10px; border-top: 1px solid var(--border); }
-  .badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 99px; margin-left: 4px; }
-  .badge-red { background: #7f1d1d; color: #fca5a5; }
-  .badge-green { background: #14532d; color: #86efac; }
-  .badge-amber { background: #451a03; color: #fcd34d; }
-  .tel { color: var(--cyan); font-weight: 700; font-size: 16px; text-decoration: none; }
-  a { color: var(--cyan); }
-  @media (max-width: 400px) { .booking-grid { grid-template-columns: 1fr; } }
+:root{--bg:#0f172a;--s1:#1e293b;--s2:#273549;--bd:#334155;--tx:#f1f5f9;--mu:#94a3b8;
+--cy:#22d3ee;--am:#f59e0b;--rd:#ef4444;--gn:#22c55e;--in:#818cf8;--or:#f97316}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font-family:-apple-system,'Helvetica Neue',sans-serif;font-size:15px;line-height:1.65}
+a{color:var(--cy);text-decoration:none}
+a:hover{text-decoration:underline}
+.sub{font-size:12px;color:var(--mu);margin-top:3px}
+.muted{color:var(--mu)}
+b{font-weight:700}
+
+/* Nav */
+.toc{background:var(--s1);border-bottom:1px solid var(--bd);padding:12px 16px;position:sticky;top:0;z-index:100;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+.toc a{color:var(--cy);font-size:13px;margin-right:14px;padding:4px 8px;border-radius:6px;display:inline-block}
+.toc a:hover{background:var(--s2)}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#0c4a6e,#0f172a);padding:36px 20px 28px;text-align:center;border-bottom:1px solid var(--bd)}
+.hero h1{font-size:26px;font-weight:900;letter-spacing:-0.5px}
+.hero p{color:var(--mu);font-size:13px;margin-top:6px}
+
+/* SOS Bar */
+.sos{background:#7f1d1d;border:1px solid #dc2626;margin:14px;border-radius:12px;padding:14px 18px}
+.sos h2{color:#fca5a5;font-size:14px;margin-bottom:8px}
+.sos .num{font-size:24px;font-weight:900;color:#fff;letter-spacing:1px}
+.sos .sm{color:#fca5a5;font-size:12px;margin-top:6px}
+.sos-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:4px}
+
+/* Sections */
+.sec{margin:0 12px 22px}
+.sec-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--mu);padding:4px 0 10px;border-bottom:1px solid var(--bd);margin-bottom:12px}
+.card{background:var(--s1);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.card h3{font-size:15px;font-weight:700;margin-bottom:8px}
+.card pre{white-space:pre-wrap;font-family:inherit;font-size:13.5px;color:#cbd5e1;line-height:1.75}
+.warn-card{background:#2d1800;border-color:#b45309}
+.warn-card h3{color:var(--am)}
+.danger-card{background:#1a0505;border-color:#b91c1c}
+.danger-card h3{color:#fca5a5}
+.info-card{background:#0c1a30;border-color:#1e40af}
+.info-card h3{color:#93c5fd}
+
+/* Booking grid */
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.bitem{background:var(--s2);border-radius:8px;padding:10px 12px}
+.bitem .lbl{font-size:11px;color:var(--mu);margin-bottom:3px}
+.bitem .val{font-size:14px;font-weight:600}
+
+/* Tags */
+.tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;display:inline-block}
+.tag.red{background:#7f1d1d;color:#fca5a5}
+.tag.amber{background:#451a03;color:#fcd34d}
+.tag.green{background:#14532d;color:#86efac}
+.tag.blue{background:#1e3a5f;color:#93c5fd}
+
+/* Weather table */
+.scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:10px}
+.wtbl{width:100%;border-collapse:collapse;font-size:13px;min-width:520px}
+.wtbl th{background:var(--s2);padding:7px 10px;text-align:left;color:var(--mu);font-weight:600;white-space:nowrap}
+.wtbl td{padding:7px 10px;border-top:1px solid var(--bd);vertical-align:middle;white-space:nowrap}
+.wtbl .dt{font-weight:700;color:var(--cy)}
+
+/* Road table */
+.rtbl{width:100%;border-collapse:collapse;font-size:13px}
+.rtbl th{background:var(--s2);padding:7px 10px;text-align:left;color:var(--mu)}
+.rtbl td{padding:7px 10px;border-top:1px solid var(--bd)}
+
+/* Warning lights */
+.lrow{display:flex;gap:10px;padding:8px 10px;border-radius:8px;margin-bottom:5px;align-items:flex-start}
+.lrow.low{background:#1c1a09;border-left:3px solid #ca8a04}
+.lrow.mid{background:#0c1a2e;border-left:3px solid #3b82f6}
+.lrow.high{background:#1a0808;border-left:3px solid #dc2626}
+.lrow .ico{font-size:18px;width:26px;text-align:center;flex-shrink:0;padding-top:1px}
+.lrow .nm{font-size:13px;font-weight:700}
+.lrow .ds{font-size:12px;color:var(--mu)}
+
+/* F-road */
+.fcard{background:var(--s2);border:1px solid var(--bd);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.fcard .fname{font-size:16px;font-weight:900;color:var(--am);margin-bottom:4px}
+.fcard .fdesc{font-size:13px;color:#cbd5e1;line-height:1.7}
+
+/* Itinerary pills */
+.day-pill{display:flex;align-items:center;gap:10px;background:var(--s2);border-radius:10px;padding:10px 12px;margin-bottom:6px}
+.day-pill .emoji{font-size:22px;flex-shrink:0}
+.day-pill .info{flex:1;min-width:0}
+.day-pill .dl{font-size:13px;font-weight:700}
+.day-pill .ds{font-size:12px;color:var(--mu)}
+.day-pill .badge{font-size:11px;padding:2px 7px;border-radius:99px;background:#0c4a6e;color:#7dd3fc;flex-shrink:0}
+
+/* Accom */
+.acard{background:var(--s1);border:1px solid #312e81;border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.acard .aname{font-size:14px;font-weight:700;color:var(--in)}
+.acard .adate{font-size:12px;color:var(--mu);margin:3px 0}
+.acard .arow{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.acard .chip{font-size:11px;background:var(--s2);padding:2px 8px;border-radius:6px;color:#cbd5e1}
+
+@media(max-width:400px){.bgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <!-- TOC -->
-<nav class="toc">
-  🧭
+<nav class="toc">🧭
+  <a href="#sos">緊急</a>
   <a href="#booking">訂單</a>
   <a href="#pickup">取車</a>
-  <a href="#emergency">緊急</a>
+  <a href="#weather">天氣</a>
+  <a href="#froad">F-Road</a>
+  <a href="#itinerary">行程</a>
+  <a href="#hotels">住宿</a>
   <a href="#accident">事故</a>
   <a href="#flat">爆胎</a>
   <a href="#stuck">陷車</a>
@@ -75,274 +124,590 @@
 
 <!-- Hero -->
 <div class="hero">
-  <h1>🧊 冰島旅遊手冊 2026</h1>
-  <p>8/20 出發 — 9/4 返台 ✈️ 離線可用</p>
+  <h1>🧊 冰島旅遊完全手冊 2026</h1>
+  <p>8/20 出發 — 9/4 返台 ✈️　離線可用・訂單 #154755</p>
 </div>
 
 <!-- SOS -->
-<div class="sos-bar">
-  <h2>🚨 緊急號碼</h2>
-  <div><a class="number" href="tel:+3547874444">+354-787-4444</a> <span style="color:#fca5a5;font-size:13px">Lotus 租車（按 3）</span></div>
-  <div style="margin-top:6px"><a class="number" href="tel:112" style="font-size:22px">112</a> <span style="color:#fca5a5;font-size:13px">冰島緊急救援</span></div>
-  <div class="sub">📧 lotus@lotuscarrental.is　　⚠️ 禁止自行叫拖吊或修車廠！</div>
+<div class="sos" id="sos">
+  <h2>🚨 緊急號碼 — 隨時可用</h2>
+  <div class="sos-row">
+    <div><div class="num"><a href="tel:+3547874444" style="color:#fff">+354-787-4444</a></div><div style="color:#fca5a5;font-size:12px">Lotus 租車 → 按 3（道路救援）</div></div>
+    <div><div class="num"><a href="tel:112" style="color:#fff">112</a></div><div style="color:#fca5a5;font-size:12px">冰島緊急救援 SOS</div></div>
+    <div><div class="num"><a href="tel:1777" style="color:#fff">1777</a></div><div style="color:#fca5a5;font-size:12px">道路狀況查詢</div></div>
+  </div>
+  <div class="sm">📧 lotus@lotuscarrental.is　⚠️ <b>絕對不可自行叫拖吊或修車廠，否則保險直接失效！</b></div>
 </div>
 
 <!-- 訂單 -->
-<section class="section" id="booking">
-  <div class="section-title">🚗 租車訂單</div>
+<section class="sec" id="booking">
+  <div class="sec-title">🚗 租車訂單</div>
   <div class="card">
-    <h3>訂單編號：154755　<span class="badge badge-green">Platinum 保險</span></h3>
-    <div class="booking-grid" style="margin-top:12px">
-      <div class="booking-item"><div class="label">取車</div><div class="value">8/21（五）17:00</div></div>
-      <div class="booking-item"><div class="label">還車</div><div class="value">9/3（四）20:00</div></div>
-      <div class="booking-item"><div class="label">車型</div><div class="value">Toyota RAV4 4x4</div></div>
-      <div class="booking-item"><div class="label">保險自付額</div><div class="value" style="color:#86efac">0 ISK ✅</div></div>
-      <div class="booking-item" style="grid-column:1/-1"><div class="label">地點</div><div class="value" style="font-size:13px">Flugvellir 6, 230 Keflavík</div></div>
+    <h3>訂單 #154755　<span class="tag green">Platinum 保險 · 自付額 0 ISK</span></h3>
+    <div class="bgrid">
+      <div class="bitem"><div class="lbl">取車</div><div class="val">8/21（五）17:00</div></div>
+      <div class="bitem"><div class="lbl">還車</div><div class="val">9/3（四）20:00</div></div>
+      <div class="bitem"><div class="lbl">車型</div><div class="val">Toyota RAV4 4WD</div></div>
+      <div class="bitem"><div class="lbl">年份</div><div class="val">2023–2025 自動檔</div></div>
+      <div class="bitem" style="grid-column:1/-1"><div class="lbl">地點</div><div class="val" style="font-size:13px">Lotus Car Rental, Flugvellir 6, 230 Keflavík</div></div>
     </div>
-    <div style="margin-top:12px;font-size:13px;color:var(--muted)">
-      ✅ 4WD &nbsp;✅ F-road 允許 &nbsp;✅ 加熱座椅 &nbsp;✅ 免費GPS &nbsp;✅ Wi-Fi（Platinum 免費）<br>
-      ✅ USB/AUX &nbsp;✅ 無線充電 &nbsp;✅ 倒車攝影機 &nbsp;✅ 冬季輪胎<br><br>
-      <strong>注意：</strong>攜帶駕照 · 禁止吸菸 · 保持清潔 · 還車加滿油
+    <div style="margin-top:12px;font-size:13px;color:var(--mu);line-height:2">
+      ✅ 4WD &nbsp;✅ F-road 允許 &nbsp;✅ 加熱座椅/方向盤 &nbsp;✅ 免費GPS &nbsp;✅ Platinum含Wi-Fi<br>
+      ✅ USB/AUX &nbsp;✅ 無線充電 &nbsp;✅ 倒車攝影機 &nbsp;✅ 冬季輪胎 &nbsp;✅ 580L行李空間<br><br>
+      <b style="color:var(--tx)">還車注意：</b>攜帶駕照 · 禁止吸菸 · 保持清潔 · 加滿油
     </div>
   </div>
 </section>
 
 <!-- 取車 -->
-<section class="section" id="pickup">
-  <div class="section-title">🛬 KEF 機場取車流程</div>
+<section class="sec" id="pickup">
+  <div class="sec-title">🛬 KEF 機場取車流程</div>
   <div class="card">
-    <h3>步驟流程</h3>
+    <h3>步驟（今天適用）</h3>
     <pre>1. 取行李 → 清關 → 走出入境大廳
 2. 找機場外 Shuttle Stop（接駁站）
 3. 搭免費接駁車（約7分鐘）到辦公室
 
-⏰ 05:00–18:00 到站：直接搭車，不需預約
-⏰ 18:00 以後到站：先清關再打電話
-   📞 +354-787-4444（按 1）
-   或 shuttle.lotuscarrental.is 預約
+⏰ 05:00–18:00 到站 → 直接搭車，不需預約
+⏰ 18:00 以後到站 → 清關後打電話
+   📞 +354-787-4444（按 1）預約接駁
 
-4. 備妥文件：駕照 + 護照 + 付款信用卡
+4. 備妥文件：駕照 ＋ 護照 ＋ 信用卡（付款人本人）
 5. 現場簽署租車合約
-6. 取鑰匙前：拍照記錄車身現況（四面＋里程）</pre>
+6. ⚠️ 取鑰匙前先繞車拍照：四面＋里程表＋油表</pre>
   </div>
 </section>
 
-<!-- 緊急救援 -->
-<section class="section" id="emergency">
-  <div class="section-title">🚨 緊急道路救援</div>
-  <div class="card danger">
-    <h3>⚠️ 鐵則：任何狀況先打給 Lotus</h3>
-    <pre>自行叫拖吊或修車廠 → 保險直接失效！
+<!-- 天氣 -->
+<section class="sec" id="weather">
+  <div class="sec-title">🌤️ 天氣概況 8/20–8/25（vedur.is 資料）</div>
+  <div class="card warn-card" style="margin-bottom:12px">
+    <h3>⚠️ 本週天氣重要提醒</h3>
+    <pre>8/22（六）全島：鋒面通過，幾乎全線大雨＋強風
+  → 黃金圈風速達 28–48 km/h，雨量 19–27mm
+  → Vík 南海岸風速 45 km/h，陣風達 62 km/h
+  → 高地 Landmannalaugar 風速 53 km/h，陣風 77 km/h
+  ⚠️ 8/22 若行程在高地請特別謹慎，考慮調整
 
-📞 +354-787-4444 → 按 Option 3
-📧 lotus@lotuscarrental.is
-   主旨：Breakdown Assistance – 154755
-   附上：問題描述 + 現場照片 + GPS位置</pre>
+8/24（一）Vík 南海岸：持續大風雨，瀑布區注意
+  → Vík 陣風高達 77 km/h，降雨 22mm
+  → 黑沙灘：查退潮時間，大風下禁止接近海浪
+
+建議每天出發前查：en.vedur.is</pre>
   </div>
+
+    <div class="card">
+      <h3>雷克雅維克 Reykjavík</h3>
+      <p class="sub">📡 Reykjavík 氣象站 &nbsp;|&nbsp; 📅 8/21–8/23 住宿地</p>
+      <div class="scroll-x">
+      <table class="wtbl">
+        <thead><tr><th>日期</th><th>天氣</th><th>氣溫</th><th>降雨</th><th>風速 km/h</th><th>狀況</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dt">8/20 Thu</td>
+          <td>☁️ 陰天</td>
+          <td><b>13</b>/<span class="muted">10°C</span></td>
+          <td>🌧️ 0.0mm <span class="muted">(8%)</span></td>
+          <td>💨 12 <span class="muted">陣23</span></td>
+          <td><span class="tag green">✅ 尚可</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/21 Fri</td>
+          <td>🌦️ 毛毛雨</td>
+          <td><b>12</b>/<span class="muted">10°C</span></td>
+          <td>🌧️ 2.2mm <span class="muted">(98%)</span></td>
+          <td>💨 21 <span class="muted">陣40</span></td>
+          <td><span class="tag green">✅ 尚可</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/22 Sat</td>
+          <td>🌧️ 中雨</td>
+          <td><b>12</b>/<span class="muted">9°C</span></td>
+          <td>🌧️ 28.6mm <span class="muted">(100%)</span></td>
+          <td>💨 27 <span class="muted">陣50</span></td>
+          <td><span class="tag amber">💨 大風27.0km/h</span> <span class="tag red">🌧️ 大雨29mm</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/23 Sun</td>
+          <td>☁️ 陰天</td>
+          <td><b>12</b>/<span class="muted">7°C</span></td>
+          <td>🌧️ 0.0mm <span class="muted">(53%)</span></td>
+          <td>💨 13 <span class="muted">陣31</span></td>
+          <td><span class="tag green">✅ 尚可</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/24 Mon</td>
+          <td>🌧️ 大毛毛雨</td>
+          <td><b>13</b>/<span class="muted">9°C</span></td>
+          <td>🌧️ 7.2mm <span class="muted">(57%)</span></td>
+          <td>💨 18 <span class="muted">陣34</span></td>
+          <td><span class="tag amber">🌦️ 有雨7mm</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/25 Tue</td>
+          <td>🌦️ 小毛毛雨</td>
+          <td><b>14</b>/<span class="muted">11°C</span></td>
+          <td>🌧️ 0.9mm <span class="muted">(65%)</span></td>
+          <td>💨 24 <span class="muted">陣46</span></td>
+          <td><span class="tag green">✅ 尚可</span></td>
+        </tr></tbody>
+      </table>
+      </div>
+    </div>
+    <div class="card">
+      <h3>黃金圈 / Hella 周邊</h3>
+      <p class="sub">📡 Hella / Rangárþing ytra 氣象站 &nbsp;|&nbsp; 📅 8/22 黃金圈；8/23–8/24 住宿 Hella</p>
+      <div class="scroll-x">
+      <table class="wtbl">
+        <thead><tr><th>日期</th><th>天氣</th><th>氣溫</th><th>降雨</th><th>風速 km/h</th><th>狀況</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dt">8/20 Thu</td>
+          <td>🌫️ 霧</td>
+          <td><b>14</b>/<span class="muted">1°C</span></td>
+          <td>🌧️ 0.0mm <span class="muted">(0%)</span></td>
+          <td>💨 15 <span class="muted">陣27</span></td>
+          <td><span class="tag green">✅ 尚可</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/21 Fri</td>
+          <td>🌦️ 小毛毛雨</td>
+          <td><b>11</b>/<span class="muted">7°C</span></td>
+          <td>🌧️ 0.9mm <span class="muted">(99%)</span></td>
+          <td>💨 18 <span class="muted">陣33</span></td>
+          <td><span class="tag green">✅ 尚可</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/22 Sat</td>
+          <td>🌧️ 小雨</td>
+          <td><b>11</b>/<span class="muted">10°C</span></td>
+          <td>🌧️ 18.7mm <span class="muted">(100%)</span></td>
+          <td>💨 28 <span class="muted">陣48</span></td>
+          <td><span class="tag amber">💨 大風28.3km/h</span> <span class="tag red">🌧️ 大雨19mm</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/23 Sun</td>
+          <td>🌦️ 毛毛雨</td>
+          <td><b>13</b>/<span class="muted">9°C</span></td>
+          <td>🌧️ 5.9mm <span class="muted">(63%)</span></td>
+          <td>💨 23 <span class="muted">陣38</span></td>
+          <td><span class="tag amber">🌦️ 有雨6mm</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/24 Mon</td>
+          <td>🌦️ 毛毛雨</td>
+          <td><b>12</b>/<span class="muted">8°C</span></td>
+          <td>🌧️ 5.2mm <span class="muted">(51%)</span></td>
+          <td>💨 23 <span class="muted">陣36</span></td>
+          <td><span class="tag amber">🌦️ 有雨5mm</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/25 Tue</td>
+          <td>🌦️ 陣雨</td>
+          <td><b>14</b>/<span class="muted">9°C</span></td>
+          <td>🌧️ 9.9mm <span class="muted">(57%)</span></td>
+          <td>💨 27 <span class="muted">陣46</span></td>
+          <td><span class="tag amber">💨 大風27.0km/h</span> <span class="tag amber">🌦️ 有雨10mm</span> <span class="tag amber">陣雨型</span></td>
+        </tr></tbody>
+      </table>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Vík 維克 / 南海岸</h3>
+      <p class="sub">📡 Vík í Mýrdal 氣象站 &nbsp;|&nbsp; 📅 8/24–8/25 住宿 Vík；黑沙灘、瀑布</p>
+      <div class="scroll-x">
+      <table class="wtbl">
+        <thead><tr><th>日期</th><th>天氣</th><th>氣溫</th><th>降雨</th><th>風速 km/h</th><th>狀況</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dt">8/20 Thu</td>
+          <td>☁️ 陰天</td>
+          <td><b>14</b>/<span class="muted">7°C</span></td>
+          <td>🌧️ 0.0mm <span class="muted">(0%)</span></td>
+          <td>💨 33 <span class="muted">陣47</span></td>
+          <td><span class="tag amber">💨 大風32.8km/h</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/21 Fri</td>
+          <td>🌦️ 小毛毛雨</td>
+          <td><b>12</b>/<span class="muted">8°C</span></td>
+          <td>🌧️ 0.7mm <span class="muted">(88%)</span></td>
+          <td>💨 32 <span class="muted">陣45</span></td>
+          <td><span class="tag amber">💨 大風31.7km/h</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/22 Sat</td>
+          <td>🌦️ 陣雨</td>
+          <td><b>12</b>/<span class="muted">11°C</span></td>
+          <td>🌧️ 19.3mm <span class="muted">(100%)</span></td>
+          <td>💨 45 <span class="muted">陣62</span></td>
+          <td><span class="tag red">⚠️ 強風44.6km/h</span> <span class="tag red">🌧️ 大雨19mm</span> <span class="tag amber">陣雨型</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/23 Sun</td>
+          <td>🌦️ 陣雨</td>
+          <td><b>14</b>/<span class="muted">9°C</span></td>
+          <td>🌧️ 11.1mm <span class="muted">(73%)</span></td>
+          <td>💨 30 <span class="muted">陣56</span></td>
+          <td><span class="tag amber">💨 大風29.9km/h</span> <span class="tag amber">🌦️ 有雨11mm</span> <span class="tag amber">陣雨型</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/24 Mon</td>
+          <td>🌦️ 陣雨</td>
+          <td><b>10</b>/<span class="muted">8°C</span></td>
+          <td>🌧️ 22.0mm <span class="muted">(82%)</span></td>
+          <td>💨 44 <span class="muted">陣77</span></td>
+          <td><span class="tag red">⚠️ 強風43.9km/h</span> <span class="tag red">🌧️ 大雨22mm</span> <span class="tag amber">陣雨型</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/25 Tue</td>
+          <td>🌦️ 陣雨</td>
+          <td><b>13</b>/<span class="muted">10°C</span></td>
+          <td>🌧️ 17.3mm <span class="muted">(90%)</span></td>
+          <td>💨 30 <span class="muted">陣58</span></td>
+          <td><span class="tag amber">💨 大風29.8km/h</span> <span class="tag red">🌧️ 大雨17mm</span> <span class="tag amber">陣雨型</span></td>
+        </tr></tbody>
+      </table>
+      </div>
+    </div>
+    <div class="card">
+      <h3>中央高地 Landmannalaugar</h3>
+      <p class="sub">📡 Landmannalaugar 氣象站（海拔 619m） &nbsp;|&nbsp; 📅 8/23 全天健行主場</p>
+      <div class="scroll-x">
+      <table class="wtbl">
+        <thead><tr><th>日期</th><th>天氣</th><th>氣溫</th><th>降雨</th><th>風速 km/h</th><th>狀況</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dt">8/20 Thu</td>
+          <td>☁️ 陰天</td>
+          <td><b>14</b>/<span class="muted">4°C</span></td>
+          <td>🌧️ 0.0mm <span class="muted">(0%)</span></td>
+          <td>💨 18 <span class="muted">陣28</span></td>
+          <td><span class="tag green">✅ 尚可</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/21 Fri</td>
+          <td>☁️ 陰天</td>
+          <td><b>10</b>/<span class="muted">3°C</span></td>
+          <td>🌧️ 0.0mm <span class="muted">(61%)</span></td>
+          <td>💨 30 <span class="muted">陣45</span></td>
+          <td><span class="tag amber">💨 大風30.2km/h</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/22 Sat</td>
+          <td>🌦️ 毛毛雨</td>
+          <td><b>9</b>/<span class="muted">7°C</span></td>
+          <td>🌧️ 8.3mm <span class="muted">(90%)</span></td>
+          <td>💨 53 <span class="muted">陣77</span></td>
+          <td><span class="tag red">⚠️ 強風52.9km/h</span> <span class="tag amber">🌦️ 有雨8mm</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/23 Sun</td>
+          <td>🌦️ 陣雨</td>
+          <td><b>11</b>/<span class="muted">5°C</span></td>
+          <td>🌧️ 4.4mm <span class="muted">(63%)</span></td>
+          <td>💨 30 <span class="muted">陣49</span></td>
+          <td><span class="tag amber">💨 大風29.6km/h</span> <span class="tag amber">陣雨型</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/24 Mon</td>
+          <td>🌧️ 大毛毛雨</td>
+          <td><b>6</b>/<span class="muted">4°C</span></td>
+          <td>🌧️ 8.9mm <span class="muted">(57%)</span></td>
+          <td>💨 22 <span class="muted">陣46</span></td>
+          <td><span class="tag amber">🌦️ 有雨9mm</span></td>
+        </tr>
+        <tr>
+          <td class="dt">8/25 Tue</td>
+          <td>🌧️ 小雨</td>
+          <td><b>11</b>/<span class="muted">6°C</span></td>
+          <td>🌧️ 8.3mm <span class="muted">(82%)</span></td>
+          <td>💨 31 <span class="muted">陣53</span></td>
+          <td><span class="tag amber">💨 大風31.3km/h</span> <span class="tag amber">🌦️ 有雨8mm</span></td>
+        </tr></tbody>
+      </table>
+      </div>
+    </div>
+</section>
+
+<!-- F-Road -->
+<section class="sec" id="froad">
+  <div class="sec-title">🏔️ F-Road 高地山路（8/23 行程）</div>
+  <div class="card warn-card">
+    <h3>F-Road 鐵則</h3>
+    <pre>✅ Toyota RAV4 4WD → 可合法進入 F-road
+❌ 非道路駕駛（off-road） → 違法，重罰 + 刑事責任
+❌ 在 F-road 以外地區亂開 → 保險完全失效
+
+出發前必查：road.is → Travel Info → Road Conditions
+如 F-road 未開放 → 絕對不可進入！</pre>
+  </div>
+
+  <div class="fcard">
+    <div class="fname">F26 — Sprengisandur</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+      <span class="tag amber">全長約 200km</span>
+      <span class="tag red">多處河流涉水</span>
+      <span class="tag blue">海拔 800–900m</span>
+    </div>
+    <div class="fdesc">
+      冰島最著名的高地中央路線，穿越噴赫沙漠（Sprengisandur）火山沙漠地帶。
+      你的路線：1號公路往東 → <b>F26 往北</b> → D208 → <b>F224</b> 抵達 Landmannalaugar。<br><br>
+      <b>注意事項：</b><br>
+      • 全線砂石路，速限建議 ≤ 30–40 km/h<br>
+      • 有多處無橋河流需涉水（Þjórsá 支流等），夏季水量因融雪而午後最高<br>
+      • 最佳涉水時間：清晨 6–8 點（融雪前水位最低）<br>
+      • 涉水前必須下車步行確認水深，水深超過膝蓋不可過<br>
+      • 無加油站、無手機訊號、無廁所，全程需自備食水<br>
+      • 若天氣惡劣或道路未開放，請勿強行進入
+    </div>
+  </div>
+
+  <div class="fcard">
+    <div class="fname">F208 — Fjallabak South／North（南北線）</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+      <span class="tag amber">南線從 Hella 方向</span>
+      <span class="tag amber">北線從 F26 分支</span>
+      <span class="tag blue">海拔 600–800m</span>
+    </div>
+    <div class="fdesc">
+      F208 分南北兩段，均可通往 Landmannalaugar 地區。<br><br>
+      <b>F208 南線（從 Hella/Landvegur 方向進入）：</b><br>
+      • 路況相對較好，但仍有砂石與河流<br>
+      • 途經 Frostastaðavatn 湖，景色優美<br>
+      • 適合從南部出發前往 Landmannalaugar<br><br>
+      <b>F208 北線（從 F26 側入）：</b><br>
+      • 地形更崎嶇，部分路段坡度較陡<br>
+      • 接近 Landmannalaugar 的最後一段通常較顛簸
+    </div>
+  </div>
+
+  <div class="fcard">
+    <div class="fname">F224 — Landmannalaugar 園區道路</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+      <span class="tag green">直達 Landmannalaugar</span>
+      <span class="tag amber">短段涉水</span>
+    </div>
+    <div class="fdesc">
+      F224 為進入 Landmannalaugar 營地前的最後一段路，非常短但地標性強。<br><br>
+      • 道路末端有一段著名的小河涉水，是進入 Landmannalaugar 的「儀式感」<br>
+      • 水位通常不深（夏季晴天約 20–40cm），RAV4 可輕鬆通過<br>
+      • 但雨後或融雪旺盛時水位可能暴漲，務必先下車確認<br>
+      • 停車場在終點，停車費 1,500 ISK（Parka App 預約）<br>
+      • 📌 記得 8/23 停車位已預訂
+    </div>
+  </div>
+
+  <div class="fcard">
+    <div class="fname">F225 — Landmannaleið（西線替代路）</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+      <span class="tag blue">替代路線</span>
+      <span class="tag amber">需 4WD</span>
+    </div>
+    <div class="fdesc">
+      F225 為從西北方向進入 Landmannalaugar 的另一條路線，可從 Þórsmörk 方向連接。<br><br>
+      • 路況較 F208 南線更具挑戰性，涉水點較多<br>
+      • 通常不是主要進出路線，作為備用了解即可<br>
+      • 沿途可見 Torfajökull 地熱火山區地貌
+    </div>
+  </div>
+
+  <div class="card info-card">
+    <h3>🗺️ 8/23 建議路線與時間</h3>
+    <pre>06:00 出發（Hella 住宿）
+  ↓ 1號公路往東約 40km
+  ↓ 轉入 F26 往北（注意！確認路況）
+  ↓ 接 F208 北線 或 D208
+  ↓ 接 F224 抵達 Landmannalaugar
+約 10:00 抵達（路況好約 3.5h）
+
+⚠️ 8/23 天氣：多雲，降雨 4.4mm，風 30km/h
+   → 可行，但需注意高地突發天氣
+
+最佳健行：Brennisteinsalda（彩虹山）
+  距離：8.2km  爬升：376m  時間：約 5hr
+  難度：中等，帶防水外套
+
+16:00 出發 → 前往 Hella 住宿（約 1.5–2hr）</pre>
+  </div>
+</section>
+
+<!-- 行程 -->
+<section class="sec" id="itinerary">
+  <div class="sec-title">📅 行程總覽</div>
+  <div class="day-pill"><div class="emoji">✈️</div><div class="info"><div class="dl">8/20（四）出發日</div><div class="ds">TPE→AMS→KEF 共約 18hr</div></div></div>
+  <div class="day-pill"><div class="emoji">🏙️</div><div class="info"><div class="dl">8/21（五）抵達雷克雅維克</div><div class="ds">15:25 落地 → 取車 → 小豬超市 → 彩虹街 → 哈爾格林姆教堂</div></div><span class="badge">248km</span></div>
+  <div class="day-pill"><div class="emoji">⭕</div><div class="info"><div class="dl">8/22（六）黃金圈一日遊</div><div class="ds">辛格韋德利→藍色秘境瀑布→噴泉→古佛斯→火口湖 + 文化之夜煙火</div></div><span class="badge">248km</span></div>
+  <div class="day-pill"><div class="emoji">🌈</div><div class="info"><div class="dl">8/23（日）中央高地 Landmannalaugar</div><div class="ds">F26→D208→F224，彩虹山健行 8.2km（⚠️ 出發前查 road.is）</div></div><span class="badge">326km</span></div>
+  <div class="day-pill"><div class="emoji">🌊</div><div class="info"><div class="dl">8/24（一）南海岸瀑布</div><div class="ds">Seljalandsfoss→Skógafoss→迪霍拉里燈塔→Reynisfjara黑沙灘</div></div><span class="badge">121km</span></div>
+  <div class="day-pill"><div class="emoji">🏔️</div><div class="info"><div class="dl">8/25（二）峽谷＆冰河湖</div><div class="ds">羽毛或穆拉峽谷→傑古沙龍冰河湖→鑽石冰沙灘</div></div><span class="badge">261km</span></div>
+  <div class="day-pill"><div class="emoji">🧊</div><div class="info"><div class="dl">8/26（三）Vatnajökull 冰川健行</div><div class="ds">Glacier Adventures 09:30→15:00（5–6hr）</div></div></div>
+  <div class="day-pill"><div class="emoji">🏞️</div><div class="info"><div class="dl">8/27（四）東峽灣</div><div class="ds">蝙蝠山→Djúpivogur→多層瀑布→彩虹小鎮 Seyðisfjörður</div></div><span class="badge">306km</span></div>
+  <div class="day-pill"><div class="emoji">🌋</div><div class="info"><div class="dl">8/28（五）北部火山地熱帶</div><div class="ds">黛提瀑布→克拉夫拉火山→地熱谷→惠爾火山→黑色城堡</div></div><span class="badge">337km</span></div>
+  <div class="day-pill"><div class="emoji">🐋</div><div class="info"><div class="dl">8/29（六）賞鯨＆地熱海浴</div><div class="ds">胡薩維克賞鯨 3hr + Geosea 地熱海浴</div></div></div>
+  <div class="day-pill"><div class="emoji">🏘️</div><div class="info"><div class="dl">8/30（日）阿克雷里</div><div class="ds">眾神瀑布→購物大街→大教堂→Forest Lagoon 溫泉</div></div><span class="badge">82km</span></div>
+  <div class="day-pill"><div class="emoji">☕</div><div class="info"><div class="dl">8/31（一）耍廢日</div><div class="ds">咖啡廳→探險小島→埃亞峽灣</div></div></div>
+  <div class="day-pill"><div class="emoji">🛣️</div><div class="info"><div class="dl">9/1（二）西部長途</div><div class="ds">草屋博物館→巨人峽谷→Kirkjufell 草帽山方向</div></div><span class="badge">419km</span></div>
+  <div class="day-pill"><div class="emoji">🗻</div><div class="info"><div class="dl">9/2（三）斯奈菲爾半島</div><div class="ds">草帽山→黑沙灘→斯奈菲爾火山公園→黑教堂→海豹沙灘</div></div></div>
+  <div class="day-pill"><div class="emoji">🏁</div><div class="info"><div class="dl">9/3（四）返回</div><div class="ds">最後採買→20:00 還車</div></div></div>
+  <div class="day-pill"><div class="emoji">✈️</div><div class="info"><div class="dl">9/4（五）返台</div><div class="ds">00:55 KEF→FRA→10:55 FRA→TPE（翌日06:10抵台）</div></div></div>
+</section>
+
+<!-- 住宿 -->
+<section class="sec" id="hotels">
+  <div class="sec-title">🏨 住宿資訊</div>
+  <div class="acard"><div class="aname">Apartments Reykjavik</div><div class="adate">8/21（五）16:00 入住 → 8/23（日）10:00 退房</div><div class="arow"><span class="chip">廚房</span><span class="chip">洗衣機</span><span class="chip">停車位</span><span class="chip">微波爐</span><span class="chip">❌不含早餐</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 2026/8/13 Due，已刷台新</div></div>
+  <div class="acard"><div class="aname">Hotel Kanslarinn Hella</div><div class="adate">8/23（日）15:00 入住 → 8/24（一）07:00–11:00 退房</div><div class="arow"><span class="chip">停車位</span><span class="chip">✅含早餐</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 2026/8/20 Due，已刷台新</div></div>
+  <div class="acard"><div class="aname">Skammidalur Guesthouse 斯卡米大魯爾農家樂</div><div class="adate">8/24（一）16:00 入住 → 8/25（二）10:00 退房</div><div class="arow"><span class="chip">共用廚房</span><span class="chip">共用衛浴</span><span class="chip">❌無洗衣機</span><span class="chip">❌不含早餐</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 2026/8/20 Due，已刷台新</div></div>
+  <div class="acard"><div class="aname">Guesthouse Nypugardar 尼部卡搭賓館</div><div class="adate">8/25（二）16:00 入住 → 8/26（三）07:30–11:00 退房</div><div class="arow"><span class="chip">私人衛浴</span><span class="chip">停車位</span><span class="chip">✅含早餐</span><span class="chip">付費洗衣</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 2026/8/21 Due，已刷台新</div></div>
+  <div class="acard"><div class="aname">Milk Factory 牛奶廠</div><div class="adate">8/26（三）15:00 入住 → 8/27（四）07:00–12:00 退房</div><div class="arow"><span class="chip">私人衛浴</span><span class="chip">停車位</span><span class="chip">✅含早餐</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 2026/8/20 Due · Angela 8/26會合</div></div>
+  <div class="acard"><div class="aname">Blabjorg Resort</div><div class="adate">8/27（四）15:00 入住 → 8/28（五）08:00–11:00 退房</div><div class="arow"><span class="chip">廚房</span><span class="chip">洗衣機</span><span class="chip">停車位</span><span class="chip">✅含早餐</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 2026/8/24 Due，已刷台新</div></div>
+  <div class="acard"><div class="aname">Guesthouse Maddy</div><div class="adate">8/28（五）16:00 入住 → 8/30（日）12:00–13:00 退房</div><div class="arow"><span class="chip">三臥公寓</span><span class="chip">廚房</span><span class="chip">洗衣機</span><span class="chip">停車位</span><span class="chip">❌不含早餐</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 2026/8/26 Due，已刷台新</div></div>
+  <div class="acard"><div class="aname">New apartment Downtown Akureyri!</div><div class="adate">8/30（日）16:00 入住 → 9/1（二）12:00 退房</div><div class="arow"><span class="chip">停車位</span><span class="chip">洗衣烘衣機</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 Airbnb · 已付 5,399 + 永豐 21,596</div></div>
+  <div class="acard"><div class="aname">Kirkjufell Guesthouse and Apartments</div><div class="adate">9/1（二）15:00 入住 → 9/3（四）08:00–12:00 退房</div><div class="arow"><span class="chip">共用廚房</span><span class="chip">洗衣機</span><span class="chip">停車位</span></div><div style="font-size:12px;color:var(--am);margin-top:6px">💳 到店付款</div></div>
 </section>
 
 <!-- 事故 -->
-<section class="section" id="accident">
-  <div class="section-title">💥 事故處理</div>
-  <div class="card">
-    <h3>發生事故 — 步驟</h3>
-    <pre>1. 📸 拍照：多角度記錄所有損傷
-2. 🔶 移至安全位置，開警示燈
-3. 📞 聯絡 Lotus：+354-787-4444 → Option 3
-
-若有對方（第三方）：
-  • 全名、電話/Email
-  • 駕照號碼（直接拍照）
-  • Kennitala（本地人身分證號）
-
-若是其他租車公司：
-  • 公司名、車牌、訂單號、駕駛資料
-
-⚠️ Platinum 保險仍需通知，對方才能求償</pre>
+<section class="sec" id="accident">
+  <div class="sec-title">💥 事故處理</div>
+  <div class="card danger-card">
+    <h3>⚠️ 鐵則：任何狀況一律先打給 Lotus</h3>
+    <pre>自行叫拖吊或修車廠 → 保險直接失效！</pre>
   </div>
   <div class="card">
-    <h3>車輛損壞後的選擇</h3>
-    <pre>🟢 車可以開：
-  • 外觀小傷（不影響行駛）→ 繼續旅程
-  • 影響行駛（缺鏡/保險桿）→ 傳位置給Lotus
-    他們會找最近修車廠（可能需要1整天）
-
-🔴 車不能開：
-  • 提供位置 + 住宿地址
-  • 等替換車輛（數小時至1天）
-  • Platinum：拖吊自付額 35,000 ISK
-  • 無Platinum：全額自付
-
-💸 拖吊費：45,000–200,000+ ISK（$310–$1,400）</pre>
+    <h3>事故步驟</h3>
+    <pre>1. 📸 多角度拍攝所有損傷
+2. 🔶 移至安全位置，開警示燈
+3. 📞 +354-787-4444 → Option 3
+4. 若有對方：全名/電話/駕照號碼/Kennitala
+   若是租車公司：公司名/車牌/訂單號</pre>
+  </div>
+  <div class="card">
+    <h3>車輛受損後選擇</h3>
+    <pre>🟢 可繼續開：輕微外觀傷 → 繼續旅程，還車處理
+   影響行駛 → 傳位置給 Lotus，找最近修車廠
+🔴 無法行駛：提供位置+住宿，等替換車（數小時至1天）
+   Platinum → 拖吊自付額 35,000 ISK
+💸 拖吊費：45,000–200,000+ ISK</pre>
   </div>
 </section>
 
 <!-- 爆胎 -->
-<section class="section" id="flat">
-  <div class="section-title">🛞 爆胎處理</div>
+<section class="sec" id="flat">
+  <div class="sec-title">🛞 爆胎處理</div>
   <div class="card">
-    <h3>方法一：換備胎</h3>
+    <h3>有備胎 → 換胎步驟</h3>
     <pre>1. 平地停車，拉手煞車
-2. 備胎在後行李箱或車底（7人座在車底）
-3. 先稍鬆螺帽，再用千斤頂頂起車
-4. 換上備胎，手鎖螺帽
-5. 放下車，扳手鎖緊
-6. 謹慎行駛，致電Lotus確認</pre>
+2. 備胎在後行李箱（7人座在車底）
+3. 先稍鬆螺帽再頂起車
+4. 換備胎，手鎖→放車→扳手鎖緊
+5. 完成後致電：+354 787 4444 → Option 3</pre>
   </div>
   <div class="card">
-    <h3>方法二：Conti MobilityKit 補胎液</h3>
-    <pre>1. 確認是否完全沒氣（還是慢漏）
-2. 慢漏氣 → 先打電話，Lotus引導去加油站充氣
-3. 找到車內 ContiMobilityKit
-4. 注入補胎液，用隨附壓縮機充氣
-5. 謹慎開到最近修車站，通知Lotus
-
-完成後致電：+354 787 4444 → Option 3</pre>
+    <h3>有 Conti MobilityKit → 補胎液</h3>
+    <pre>1. 慢漏氣 → 先打電話，Lotus 引導去加油站
+2. 完全沒氣 → 注入補胎液 + 充氣
+3. 謹慎開到最近修車站，通知 Lotus</pre>
   </div>
 </section>
 
 <!-- 陷車 -->
-<section class="section" id="stuck">
-  <div class="section-title">🪨 陷入積雪/泥地</div>
-  <div class="card warn">
-    <h3>陷車處理步驟</h3>
+<section class="sec" id="stuck">
+  <div class="sec-title">🪨 陷入積雪/泥地</div>
+  <div class="card warn-card">
+    <h3>陷車處理</h3>
     <pre>1. 📞 +354 787 4444 → Option 3（立即打）
 2. 📍 傳送 drop pin GPS 位置
 3. 📸 拍4張：前、後、左側、右側
 4. 等待 Lotus 派遣，不可接受其他人協助
 
-⚠️ 在封閉道路/F-road限制區/無冬季維護路段
-   保險完全無效，全額自付！
-
-費用：700–800 ISK/km，週末更貴
-總費用可達 45,000–200,000+ ISK</pre>
+⚠️ 封閉道路/F-road限制區 → 保險完全無效
+費用：700–800 ISK/km → 總計可達 200,000+ ISK</pre>
   </div>
 </section>
 
 <!-- 加油 -->
-<section class="section" id="fuel">
-  <div class="section-title">⛽ 加油</div>
+<section class="sec" id="fuel">
+  <div class="sec-title">⛽ 加油</div>
   <div class="card">
     <h3>N1 折扣 + 付款方式</h3>
-    <pre>🏷️ N1 折扣：
-  鑰匙圈上的 N1 小標籤 → 靠近感應器
-  自動省 5 ISK/公升
+    <pre>🏷️ N1 標籤（鑰匙圈）→ 靠感應器，省 5 ISK/公升
 
-💳 冰島自助加油站需要 PIN 碼
+冰島自助加油站需 PIN 碼
   替代：Apple Pay / Google Pay / 感應 / 簽帳卡
 
-⚠️ Pro Tip：
-  輸入「指定 ISK 金額」（例如 5000 ISK）
-  ❌ 絕對不選「Pay Full（滿額）」
-  → 會凍結大額預授權，扣款後才解凍</pre>
+⚠️ 輸入「指定 ISK 金額」（如 5000 ISK）
+❌ 絕對不選「Pay Full」→ 大額預授權凍結!</pre>
   </div>
 </section>
 
 <!-- 配備 -->
-<section class="section" id="extras">
-  <div class="section-title">📦 附加配備 &amp; 費用</div>
+<section class="sec" id="extras">
+  <div class="sec-title">📦 附加配備</div>
   <div class="card">
-    <h3>Wi-Fi 設備</h3>
-    <pre>✅ Platinum 保險 → 免費無限流量 Wi-Fi
-   支援多台設備同時連線
-
-連線方式：
-  按中間/側邊按鈕開機
-  掃描背面 QR 碼 或 輸入手寫金鑰
-
+    <h3>Wi-Fi（Platinum 已免費含）</h3>
+    <pre>連線：按中間/側邊按鈕開機 → 掃背面QR或輸入金鑰
 ⚠️ 遺失/損壞 → 賠償 15,000 ISK</pre>
   </div>
-  <div class="card">
-    <h3>瓦德拉黑達貢隧道（必看！）</h3>
-    <pre>位置：阿克雷里 ↔ 胡薩維克（8/28–8/30 會通過）
+  <div class="card warn-card">
+    <h3>瓦德拉黑達貢隧道（8/29–8/30 行程必過）</h3>
+    <pre>位置：阿克雷里 ↔ 胡薩維克
 費用：2,500 ISK/次
-
-⚠️ 未付款直接通過：
-   隧道費 + 4,500 ISK 手續費
-
-建議在「管理我的預訂」預先加入</pre>
-  </div>
-  <div class="card">
-    <h3>其他費用參考</h3>
-    <pre>GPS 導航：1,490 ISK/天（隨車已免費附贈）
-  遺失/損壞 → 45,000 ISK
-
-冰島公路實體地圖：4,580 ISK</pre>
+⚠️ 未付款通過：隧道費 + 4,500 ISK 手續費
+→ 在「管理我的預訂」預先加入！</pre>
   </div>
 </section>
 
 <!-- 警示燈 -->
-<section class="section" id="lights">
-  <div class="section-title">⚠️ 儀表板警示燈</div>
+<section class="sec" id="lights">
+  <div class="sec-title">⚠️ 儀表板警示燈</div>
   <div class="card" style="padding:12px">
-    <div style="display:flex;gap:10px;margin-bottom:12px;font-size:12px">
-      <span style="background:#ca8a04;color:#fff;padding:2px 8px;border-radius:4px">黃色 = 注意</span>
-      <span style="background:#3b82f6;color:#fff;padding:2px 8px;border-radius:4px">藍色 = 處理</span>
-      <span style="background:#dc2626;color:#fff;padding:2px 8px;border-radius:4px">紅色 = 立即停車</span>
+    <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap">
+      <span style="background:#ca8a04;color:#fff;padding:2px 10px;border-radius:4px;font-size:12px;font-weight:700">黃色 = 注意</span>
+      <span style="background:#3b82f6;color:#fff;padding:2px 10px;border-radius:4px;font-size:12px;font-weight:700">藍色 = 處理</span>
+      <span style="background:#dc2626;color:#fff;padding:2px 10px;border-radius:4px;font-size:12px;font-weight:700">紅色 = 立即停車！</span>
     </div>
-    <div class="lights-grid">
-      <div class="light-row low"><div class="icon">🌡️</div><div class="info"><div class="name">引擎藍燈</div><div class="desc">引擎冷卻中，正常，預熱後消失</div></div></div>
-      <div class="light-row low"><div class="icon">🔧</div><div class="info"><div class="name">檢查引擎燈</div><div class="desc">聯絡 Lotus 取得建議，可繼續行駛</div></div></div>
-      <div class="light-row low"><div class="icon">💡</div><div class="info"><div class="name">燈泡故障</div><div class="desc">到加油站換燈泡，或聯絡 Lotus</div></div></div>
-      <div class="light-row low"><div class="icon">🌊</div><div class="info"><div class="name">雨刷液低</div><div class="desc">到加油站補充，惡劣天氣影響能見度</div></div></div>
-      <div class="light-row low"><div class="icon">⛽</div><div class="info"><div class="name">燃油低</div><div class="desc">盡快加油！北部山區加油站稀少</div></div></div>
-      <div class="light-row low"><div class="icon">⚙️</div><div class="info"><div class="name">TCS 牽引力</div><div class="desc">謹慎駕駛，尤其是濕滑路面</div></div></div>
-      <div class="light-row low"><div class="icon">🔄</div><div class="info"><div class="name">DPF 再生（柴油）</div><div class="desc">以60km/h 行駛15-30分鐘，勿熄火</div></div></div>
-      <div class="light-row mid"><div class="icon">🚪</div><div class="info"><div class="name">車門/後箱/安全帶</div><div class="desc">確認所有門關好、安全帶扣好</div></div></div>
-      <div class="light-row mid"><div class="icon">🔵</div><div class="info"><div class="name">TPMS 輪胎氣壓</div><div class="desc">到加油站充氣（建議氣壓在駕駛側車門貼紙）</div></div></div>
-      <div class="light-row mid"><div class="icon">🅿️</div><div class="info"><div class="name">手煞車燈</div><div class="desc">完全放開手煞車；若仍亮→ 檢查煞車油</div></div></div>
-      <div class="light-row high"><div class="icon">🛑</div><div class="info"><div class="name">ABS 警告</div><div class="desc">緊急煞車受影響，謹慎行駛，聯絡 Lotus</div></div></div>
-      <div class="light-row high"><div class="icon">🛑</div><div class="info"><div class="name">BRAKE 煞車系統</div><div class="desc">立即停車！檢查煞車油，若仍亮勿繼續行駛</div></div></div>
-      <div class="light-row high"><div class="icon">🛢️</div><div class="info"><div class="name">機油壓力</div><div class="desc">立即熄火停車！加機油，聯絡 Lotus</div></div></div>
-      <div class="light-row high"><div class="icon">🔋</div><div class="info"><div class="name">電池充電</div><div class="desc">關閉電子設備，前往服務中心，有突然斷電風險</div></div></div>
-      <div class="light-row high"><div class="icon">🐢</div><div class="info"><div class="name">龜殼/跛行模式</div><div class="desc">限速20-50km/h，慢駛至安全地點，聯絡 Lotus</div></div></div>
-    </div>
+    <div class="lrow low"><div class="ico">🌡️</div><div><div class="nm">引擎藍燈</div><div class="ds">冷卻中，正常，預熱後消失</div></div></div>
+    <div class="lrow low"><div class="ico">🔧</div><div><div class="nm">檢查引擎燈</div><div class="ds">聯絡 Lotus 取得建議，可繼續行駛</div></div></div>
+    <div class="lrow low"><div class="ico">⛽</div><div><div class="nm">燃油低</div><div class="ds">盡快加油！北部山區加油站稀少</div></div></div>
+    <div class="lrow low"><div class="ico">💨</div><div><div class="nm">TCS 牽引力警告</div><div class="ds">謹慎駕駛，尤其是濕滑路面</div></div></div>
+    <div class="lrow low"><div class="ico">🔄</div><div><div class="nm">DPF 再生（柴油）</div><div class="ds">以60km/h 行駛15-30分鐘，勿熄火</div></div></div>
+    <div class="lrow mid"><div class="ico">🚪</div><div><div class="nm">車門/後箱/安全帶</div><div class="ds">出發前確認全部關好扣好</div></div></div>
+    <div class="lrow mid"><div class="ico">🔵</div><div><div class="nm">TPMS 輪胎氣壓</div><div class="ds">到加油站充氣（建議氣壓在駕駛側車門貼紙）</div></div></div>
+    <div class="lrow mid"><div class="ico">🅿️</div><div><div class="nm">手煞車燈</div><div class="ds">完全放開手煞車；若仍亮→ 檢查煞車油</div></div></div>
+    <div class="lrow high"><div class="ico">🛑</div><div><div class="nm">ABS 警告</div><div class="ds">緊急煞車受影響，謹慎行駛，聯絡 Lotus</div></div></div>
+    <div class="lrow high"><div class="ico">🛑</div><div><div class="nm">BRAKE 煞車系統</div><div class="ds">立即停車！檢查煞車油，勿繼續行駛</div></div></div>
+    <div class="lrow high"><div class="ico">🛢️</div><div><div class="nm">機油壓力</div><div class="ds">立即熄火停車！加機油，聯絡 Lotus</div></div></div>
+    <div class="lrow high"><div class="ico">🔋</div><div><div class="nm">電池充電</div><div class="ds">關閉電子設備，前往服務中心，有斷電風險</div></div></div>
+    <div class="lrow high"><div class="ico">🐢</div><div><div class="nm">龜殼/跛行模式</div><div class="ds">限速20-50km/h，慢駛至安全地點，聯絡 Lotus</div></div></div>
   </div>
 </section>
 
 <!-- 道路規範 -->
-<section class="section" id="road">
-  <div class="section-title">🛣️ 冰島道路規範</div>
+<section class="sec" id="road">
+  <div class="sec-title">🛣️ 冰島道路規範</div>
   <div class="card">
-    <h3>速限規定</h3>
-    <table class="road-table">
+    <h3>速限</h3>
+    <table class="rtbl">
       <tr><th>路況</th><th>速限</th></tr>
-      <tr><td>🏙️ 市區</td><td><strong>50 km/h</strong></td></tr>
-      <tr><td>🛣️ 柏油公路</td><td><strong>90 km/h</strong></td></tr>
-      <tr><td>🪨 碎石/砂石路</td><td><strong>80 km/h</strong></td></tr>
-      <tr><td>🏔️ F-Road 山區</td><td><strong>≤ 30 km/h</strong></td></tr>
+      <tr><td>🏙️ 市區</td><td><b>50 km/h</b></td></tr>
+      <tr><td>🛣️ 柏油公路</td><td><b>90 km/h</b></td></tr>
+      <tr><td>🪨 碎石/砂石路</td><td><b>80 km/h</b></td></tr>
+      <tr><td>🏔️ F-Road 山區</td><td><b>≤ 30 km/h</b></td></tr>
     </table>
   </div>
-  <div class="card warn">
+  <div class="card warn-card">
     <h3>基本規則</h3>
     <pre>🔆 大燈全時強制開啟（白天黑夜）
 🛡️ 所有座位強制繫安全帶
 📵 行駛中禁止手持手機
 🍺 酒駕上限：血液酒精 0.05%
-🚙 右側通行（同台灣）
-⚠️ 非道路駕駛（off-road）違法，重罰</pre>
+🌉 獨橋（Einbreiðar brúar）：對向有車靠右停等
+⚠️ 非道路駕駛 off-road → 違法，重罰+刑事</pre>
   </div>
   <div class="card">
-    <h3>🌉 獨橋（Einbreiðar Brúar）</h3>
-    <pre>全冰島有 100+ 座單線獨橋
-規則：先到者先過，但需禮讓對向
-→ 對向有車時，靠右停車等待
-→ 不可搶行！事故全責自付</pre>
-  </div>
-  <div class="card warn">
-    <h3>🏔️ F-Road 注意事項（8/23 高地）</h3>
-    <pre>✅ RAV4 4WD 可進入 F-road
-路線：1號環島公路 → F26 → D208 → F224
-
-⚠️ 出發前確認 road.is 道路狀態
-⚠️ 涉水前下車徒步探測水深
-⚠️ 最佳涉水時間：清晨6-8點（融雪前）
-⚠️ 在封閉/未授權道路上：保險完全無效</pre>
-  </div>
-
-  <div class="card">
-    <h3>📞 實用號碼 &amp; 連結</h3>
-    <table class="road-table">
+    <h3>📞 實用連結</h3>
+    <table class="rtbl">
       <tr><th>用途</th><th>號碼/網址</th></tr>
       <tr><td>🚨 緊急救援</td><td><a href="tel:112">112</a></td></tr>
       <tr><td>🚗 Lotus 租車</td><td><a href="tel:+3547874444">+354-787-4444</a></td></tr>
@@ -354,9 +719,10 @@
   </div>
 </section>
 
-<div style="text-align:center;padding:24px;color:var(--muted);font-size:12px">
-  🧊 冰島旅遊手冊 2026 · 離線版<br>
-  訂單 154755 · Lotus Car Rental · Platinum Insurance
+<div style="text-align:center;padding:28px 16px;color:var(--mu);font-size:12px;border-top:1px solid var(--bd);margin:0 12px">
+  🧊 冰島旅遊完全手冊 2026 · 離線版<br>
+  訂單 #154755 · Toyota RAV4 4WD · Platinum Insurance · 8/21–9/3<br>
+  <span style="font-size:11px">天氣資料來源：Open-Meteo / vedur.is · 製作於 2026/8/20</span>
 </div>
 
 </body>
